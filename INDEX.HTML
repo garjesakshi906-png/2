@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS3 Styling Example</title>
+
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            font-family: 'Verdana', sans-serif;
+            background: linear-gradient(120deg, #89f7fe, #66a6ff);
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+            text-transform: uppercase;
+        }
+
+        /* Navigation */
+        nav {
+            background: #444;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00ffff;
+        }
+
+        /* Section Layout */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        /* Card Styling */
+        .card {
+            flex: 1 1 300px;
+            background: white;
+            border: 2px solid #ddd;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #007BFF;
+        }
+
+        /* Button */
+        .btn {
+            background: #007BFF;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #0056b3;
+        }
+
+        /* Text Effects */
+        .highlight {
+            color: #ff4b5c;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    CSS3 Demo Page
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Gallery</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>HTML & CSS3</h2>
+        <p>This page shows <span class="highlight">modern CSS3 styling</span> techniques.</p>
+        <button class="btn">Learn More</button>
+    </div>
+
+    <div class="card">
+        <h2>Features</h2>
+        <ul>
+            <li>Gradient Background</li>
+            <li>Flexbox Layout</li>
+            <li>Rounded Borders</li>
+            <li>Box Shadow</li>
+            <li>Hover Animations</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Responsive Design</h2>
+        <p>Cards automatically adjust using flexible layout.</p>
+        <button class="btn">Explore</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 CSS3 Example
+</footer>
+
+</body>
+</html>
